@@ -144,7 +144,7 @@ Poproś o trzy rzeczy: przykładowy zestaw pytań do pomiaru, raport z pomiaru w
 
 ### Czy GEO działa dla małych firm?
 
-Tak — pod warunkiem, że firma operuje w niszy z wyraźną intencją zakupową. Lokalna klinika, kancelaria prawna czy butikowy software house mają często wyższy potencjał GEO niż duże korporacje, ponieważ AI łatwiej buduje precyzyjną rekomendację dla konkretnego specjalisty niż dla anonimowej marki zbiorowej.
+Tak — pod warunkiem, że firma operuje w niszy z wyraźną intencją zakupową. Lokalna klinika, kancelaria prawna czy butikowy software house mają często wyższy potencjał GEO niż duże korporacje, ponieważ AI łatwiej buduje precyzyjną rekomendację dla konkretnego specjalisty niż dla anonimowej marki zbiorowej. Rachunek opłacalności, widełki cenowe i 7 kroków do zrobienia samemu opisujemy w tekście [GEO dla małych i średnich firm](/blog/geo-dla-msp/).
 
 ### Jak długo trzeba czekać na efekty GEO?
 

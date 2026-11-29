@@ -208,6 +208,7 @@ Najniższy abonament to 1 200 zł netto miesięcznie, a sprawdzenie stanu wyjśc
 <li><a href="/audyt-widocznosci-w-ai/">Audyt widoczności w AI: 990 zł netto</a></li>
 <li><a href="/blog/pozycjonowanie-w-chatgpt/">Pozycjonowanie w ChatGPT: za co płacisz i jak to sprawdzić</a></li>
 <li><a href="/blog/agencja-geo-polska/">Jak wybrać agencję GEO: 7 pytań przed umową</a></li>
+<li><a href="/blog/geo-dla-msp/">GEO dla MŚP: kiedy się opłaca i od czego zacząć</a></li>
 <li><a href="/blog/geo-vs-seo/">GEO vs SEO: czym się różnią</a></li>
 <li><a href="/blog/czym-jest-geo/">Czym jest GEO: kompletny przewodnik 2026</a></li>
 <li><a href="/blog/jak-chatgpt-wybiera-firmy/">Jak ChatGPT decyduje, którą firmę polecić</a></li>
