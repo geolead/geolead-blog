@@ -15,6 +15,8 @@ keywords:
 
 **Grounding (ugruntowanie) to oparcie odpowiedzi modelu AI na treściach wyszukanych w chwili zadania pytania, a nie wyłącznie na wiedzy z treningu.** Odpowiedź ugruntowana zwykle zawiera linki do stron, z których pochodzą informacje. Dla firmy oznacza to, że jej strona może być bezpośrednim materiałem źródłowym odpowiedzi.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Słowo jest blisko związane z [RAG](/slownik/rag/). Google w przewodniku dla właścicieli stron pisze o „retrieval-augmented generation, nazywanym też groundingiem” i traktuje oba terminy jako opis tej samej techniki. W praktyce RAG częściej opisuje architekturę systemu, a grounding sam efekt: odpowiedź osadzoną w źródłach.
 
 ## Jak działa grounding: przykład Gemini

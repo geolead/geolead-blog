@@ -15,6 +15,8 @@ keywords:
 
 **LLM (Large Language Model, duży model językowy) to model sztucznej inteligencji wytrenowany na bardzo dużych zbiorach tekstu, który na podstawie pytania generuje odpowiedź słowo po słowie.** Na LLM-ach działają ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) i wiele innych asystentów. Perplexity to wyszukiwarka, która korzysta z modeli różnych dostawców.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Dla firmy ważne jest jedno: coraz więcej klientów zadaje takim asystentom pytania zakupowe („kogo polecasz do…”, „ile kosztuje…”) i dostaje gotową odpowiedź z nazwami firm, zamiast listy linków.
 
 ## Dwa źródła wiedzy modelu

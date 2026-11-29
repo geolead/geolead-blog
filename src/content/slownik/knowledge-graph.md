@@ -15,6 +15,8 @@ keywords:
 
 **Knowledge Graph (graf wiedzy) to baza faktów zapisanych jako encje i relacje między nimi: „firma X”, „ma siedzibę w”, „Poznań”; „firma X”, „świadczy usługę”, „audyt energetyczny”.** Zamiast dokumentów graf przechowuje pojedyncze, jednoznaczne twierdzenia, które maszyna może sprawdzać i łączyć.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Najbardziej znany jest Google Knowledge Graph. Z niego pochodzi panel wiedzy (Knowledge Panel), który pojawia się po prawej stronie wyników wyszukiwania dla wielu firm, osób i miejsc. Własne grafy mają Microsoft (Bing) i inni dostawcy. Otwartym grafem wiedzy jest Wikidata, z której korzysta wiele systemów, w tym projekty Wikimedia.
 
 ## Jak graf wiedzy wiąże się z AI

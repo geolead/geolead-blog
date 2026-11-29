@@ -15,6 +15,8 @@ keywords:
 
 **Vector Embedding (reprezentacja wektorowa) to zapis znaczenia fragmentu tekstu jako listy liczb, czyli punktu w przestrzeni o setkach lub tysiącach wymiarów.** Teksty o podobnym znaczeniu dostają podobne wektory, nawet jeśli używają innych słów. „Ile kosztuje audyt energetyczny budynku” i „cena świadectwa energetycznego dla biurowca” trafią blisko siebie, choć prawie nie mają wspólnych słów.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Embeddingi tworzą osobne modele (modele embeddingowe). Ich wynik nie jest odpowiedzią dla użytkownika. To narzędzie do wyszukiwania i porównywania znaczeń.
 
 ## Gdzie embeddingi spotykają się z Twoją stroną

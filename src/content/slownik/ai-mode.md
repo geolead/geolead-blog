@@ -15,6 +15,8 @@ keywords:
 
 **AI Mode (po polsku Tryb AI) to tryb wyszukiwarki Google, w którym użytkownik zamiast listy wyników dostaje odpowiedź napisaną przez model AI, z linkami do stron źródłowych, i może dopytywać w formie rozmowy.** Google opisuje go jako szczególnie przydatny przy pytaniach, które wymagają dalszej eksploracji, rozumowania albo złożonych porównań.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 W Polsce i po polsku Tryb AI działa od października 2025 r. Można go otworzyć z zakładki „Tryb AI” nad wynikami wyszukiwania, pod adresem google.com/ai albo przyciskiem w aplikacji Google.
 
 ## Jak działa AI Mode

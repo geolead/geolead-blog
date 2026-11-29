@@ -15,6 +15,8 @@ keywords:
 
 **AEO (Answer Engine Optimization) to działania, które mają sprawić, że treść i marka firmy trafią do odpowiedzi systemów udzielających odpowiedzi wprost, zamiast listy linków.** Takimi systemami są dziś m.in. ChatGPT z wyszukiwaniem, Perplexity, Microsoft Copilot oraz Google AI Overviews i [AI Mode](/slownik/ai-mode/).
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 ## AEO a GEO: dwa skróty, jeden obszar
 
 Na rynku funkcjonują obok siebie dwa skróty: AEO i GEO (Generative Engine Optimization). Google w przewodniku o funkcjach generatywnej AI wymienia oba razem, jako nazwy pracy nad widocznością w wyszukiwaniu z AI. Nie wskazuje między nimi różnicy.

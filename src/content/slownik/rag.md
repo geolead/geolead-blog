@@ -16,6 +16,8 @@ keywords:
 
 **RAG (Retrieval-Augmented Generation, generowanie wspomagane wyszukiwaniem) to technika, w której model językowy przed napisaniem odpowiedzi wyszukuje fragmenty tekstu w zewnętrznych źródłach i opiera odpowiedź na nich, a nie tylko na wiedzy z treningu.** Dzięki RAG asystent AI może podać aktualną cenę, nowy produkt albo firmę, która powstała po dacie odcięcia jego danych treningowych.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Termin pochodzi z pracy badawczej zespołu Facebook AI Research z 2020 r. Dziś RAG działa w ChatGPT z wyszukiwaniem, w Perplexity, w Google AI Overviews i AI Mode, w Copilocie oraz w firmowych chatbotach, które odpowiadają na podstawie dokumentów firmy.
 
 ## Jak działa RAG: 4 kroki

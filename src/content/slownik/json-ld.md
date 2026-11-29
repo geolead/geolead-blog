@@ -15,6 +15,8 @@ keywords:
 
 **JSON-LD (JavaScript Object Notation for Linked Data) to format, w którym strona internetowa zapisuje fakty o sobie w postaci czytelnej dla maszyn.** Użytkownik go nie widzi. Wyszukiwarki i systemy AI odczytują z niego np. nazwę firmy, adres, telefon, logo, oferowane usługi i powiązane profile.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 Słownik, którego się w nim używa, to Schema.org, wspólny projekt Google, Microsoftu, Yahoo i Yandex. Typy takie jak `Organization`, `LocalBusiness`, `Service`, `Product`, `Article` czy `FAQPage` pochodzą właśnie stąd. Google zaleca JSON-LD jako preferowany format danych strukturalnych.
 
 ## Jak to wygląda

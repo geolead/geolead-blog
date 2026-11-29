@@ -15,6 +15,8 @@ keywords:
 
 **Entity Salience (istotność encji) to miara tego, jak centralne miejsce zajmuje dana encja w tekście: czy jest głównym tematem, czy tylko pojawia się w tle.** Encją może być firma, osoba, produkt, miejsce albo pojęcie. Termin pochodzi z przetwarzania języka naturalnego (NLP). Google Cloud Natural Language API zwraca dla każdej rozpoznanej encji wynik salience od 0 do 1: im bliżej 1, tym bardziej tekst jest „o niej”.
 
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+
 W GEO używamy tego pojęcia w szerszym sensie: **czy w tekstach o Twojej usłudze to Twoja marka jest tematem, czy tylko jednym z wielu nazw na liście.** To pojęcie pomocnicze, które pomaga projektować treści. Nie jest wskaźnikiem, który da się wiarygodnie zmierzyć dla „całego internetu” ani dla modelu AI.
 
 ## Przykład: ten sam fakt, różna istotność
