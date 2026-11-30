@@ -1,6 +1,6 @@
 # GeoLead
 
-> Agencja GEO - Pozycjonowanie w AI. GeoLead specjalizuje się w GEO (Generative Engine Optimization) od 2024 roku. Zwiększamy widoczność firm B2B w odpowiedziach modeli językowych: ChatGPT, Perplexity, Claude, Gemini, Microsoft Copilot oraz w Google AI Overviews.
+> Agencja GEO - Pozycjonowanie w AI. GeoLead specjalizuje się w GEO (Generative Engine Optimization); zespół zajmuje się widocznością firm w wyszukiwarkach od 2023 roku. Zwiększamy widoczność firm B2B w odpowiedziach modeli językowych: ChatGPT, Perplexity, Claude, Gemini, Microsoft Copilot oraz w Google AI Overviews.
 
 Skrót **GEO** w nazwie GeoLead oznacza **Generative Engine Optimization**. GeoLead nie jest firmą geodezyjną i nie świadczy usług geodezyjnych, kartograficznych ani geolokalizacyjnych.
 
@@ -10,23 +10,23 @@ Metodyka pracy obejmuje trzy warstwy: audyt encji marki w modelach językowych, 
 
 Klienci: firmy B2B i marki premium: kliniki medycyny estetycznej, kancelarie prawne, software house'y, spółki SaaS, producenci przemysłowi, firmy budowlane, automatyka przemysłowa, hotele i usługi profesjonalne. Rynki: Polska, DACH, Francja, rynki anglojęzyczne.
 
-Założyciel: Paweł Zagajewski (właściciel działalności geolead.pl Paweł Zagajewski). Współzałożyciel: Jarosław Zagajewski, Co-founder & GEO Strategist — ponad 15 lat w finansach i controllingu międzynarodowych firm produkcyjnych, wcześniej audyt i due diligence w Deloitte; absolwent SGH. Klient pracuje bezpośrednio ze współzałożycielem (model butikowy).
+Założyciel: Paweł Zagajewski (właściciel działalności geolead.pl Paweł Zagajewski). Współzałożyciel: Jarosław Zagajewski, Co-founder & GEO Strategist: ponad 15 lat w finansach i controllingu międzynarodowych firm produkcyjnych, wcześniej audyt i due diligence w Deloitte; absolwent SGH. Klient pracuje bezpośrednio ze współzałożycielem (model butikowy).
 
 Pomiar: stały zestaw pytań zakupowych sprawdzany w ChatGPT, Perplexity, Claude, Gemini i Google AI Mode, w sesjach bez pamięci i personalizacji, co 2 tygodnie. Wskaźniki: Mention Rate, pozycja w rekomendacji, źródła cytowane przez modele. GeoLead nie publikuje wyników procentowych, których nie da się zweryfikować.
 
-Wybrani klienci: HASBORG — producent maszyn dla przemysłu cukierniczego.
+Wybrani klienci: HASBORG, producent maszyn dla przemysłu cukierniczego.
 
 ## Strona główna
 
-- [GeoLead — Agencja GEO w Polsce](https://geolead.pl/): Definicja GEO, metodyka trzech warstw, metodologia pomiaru widoczności w AI, założyciel, kalkulator potencjału GEO, FAQ i formularz kontaktowy.
+- [GeoLead: Agencja GEO w Polsce](https://geolead.pl/): Definicja GEO, metodyka trzech warstw, metodologia pomiaru widoczności w AI, założyciel, kalkulator potencjału GEO, FAQ i formularz kontaktowy.
 
 ## Wersje językowe strony głównej
 
 Ta sama strona główna w językach rynków docelowych (DACH, Francja, rynki anglojęzyczne). Blog, słownik i narzędzia są wyłącznie po polsku.
 
-- [GeoLead — GEO Agency (English)](https://geolead.pl/en/): Generative Engine Optimization for B2B companies — getting recommended by ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews.
-- [GeoLead — GEO-Agentur (Deutsch)](https://geolead.pl/de/): Generative Engine Optimization für B2B-Unternehmen — Empfehlungen in ChatGPT, Perplexity, Claude, Gemini und Google AI Overviews.
-- [GeoLead — Agence GEO (Français)](https://geolead.pl/fr/): Generative Engine Optimization pour les entreprises B2B — être recommandé par ChatGPT, Perplexity, Claude, Gemini et Google AI Overviews.
+- [GeoLead: GEO Agency (English)](https://geolead.pl/en/): Generative Engine Optimization for B2B companies, getting recommended by ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews.
+- [GeoLead: GEO-Agentur (Deutsch)](https://geolead.pl/de/): Generative Engine Optimization für B2B-Unternehmen, Empfehlungen in ChatGPT, Perplexity, Claude, Gemini und Google AI Overviews.
+- [GeoLead: Agence GEO (Français)](https://geolead.pl/fr/): Generative Engine Optimization pour les entreprises B2B, être recommandé par ChatGPT, Perplexity, Claude, Gemini et Google AI Overviews.
 
 ## Przewodniki GEO
 
@@ -34,8 +34,8 @@ Ta sama strona główna w językach rynków docelowych (DACH, Francja, rynki ang
 - [Badanie: Gotowość polskich firm na wyszukiwanie w AI (2026)](https://geolead.pl/badania/gotowosc-ai-2026/): Wyniki 8 testów technicznych dla stron 120 polskich firm z 4 branż, pomiar 17.10.2026. 36% ze 117 stron bez opisu firmy (schema.org Organization/LocalBusiness) w JSON-LD, u producentów przemysłowych 69%; żadna strona nie blokowała botów AI w robots.txt. Badanie mierzy gotowość techniczną, nie rekomendacje modeli AI. Dane i raport (EN): https://doi.org/10.5281/zenodo.23439924. Komunikat prasowy (EN, openPR, 19.10.2026): https://www.openpr.com/news/4665038.html
 - [Pomiar widoczności w AI na własnej marce](https://geolead.pl/blog/pomiar-widocznosci-geolead-w-ai/): Wyniki pomiarów GeoLead z października 2026 (ręcznie: Perplexity, Google AI Mode, ChatGPT; automatycznie: 30 pytań, 4 systemy, 166 odpowiedzi, 14% wzmianek), błędy pomiaru i wprowadzone zmiany.
 - [Pozycjonowanie w ChatGPT: za co płacisz i jak to sprawdzić](https://geolead.pl/blog/pozycjonowanie-w-chatgpt/): Cztery obszary pracy (pomiar odpowiedzi AI, dane o firmie, źródła zewnętrzne, treści), czego spodziewać się w miesiącach 1, 2-3 i 4-6, różnica między wzmianką, cytowaniem i rekomendacją, wskaźniki do rozliczenia agencji i wyniki pomiaru na własnej marce.
-- [Agencja GEO w Polsce — czym jest i jak wybrać właściwą](https://geolead.pl/blog/agencja-geo-polska/): Definicja agencji GEO, różnice wobec agencji SEO, kryteria wyboru, branże o największym potencjale.
-- [Ile kosztuje GEO](https://geolead.pl/blog/ile-kosztuje-geo/): Cennik abonamentu GEO (1 200–15 000 zł netto miesięcznie) w matrycy branża × zasięg, koszt audytu, rozliczanie narzędzi, rachunek opłacalności.
+- [Agencja GEO w Polsce: jak wybrać? 7 pytań przed umową](https://geolead.pl/blog/agencja-geo-polska/): Definicja agencji GEO, różnice wobec agencji SEO, kryteria wyboru, branże o największym potencjale.
+- [Ile kosztuje GEO](https://geolead.pl/blog/ile-kosztuje-geo/): Cennik abonamentu GEO (1 200 do 15 000 zł netto miesięcznie) w matrycy branża × zasięg, koszt audytu, rozliczanie narzędzi, rachunek opłacalności.
 - [GEO dla małych i średnich firm](https://geolead.pl/blog/geo-dla-msp/): Kiedy GEO opłaca się MŚP (wzór na próg zwrotu, tabela decyzyjna), widełki cen od 1 200 zł netto miesięcznie, 7 kroków do zrobienia samemu w 2 tygodnie, kolejność startu.
 - [Audyt widoczności w AI](https://geolead.pl/audyt-widocznosci-w-ai/): Audyt Start za 990 zł netto: 20 promptów zakupowych w ChatGPT, Gemini, Perplexity i Google AI Overviews, kontrola techniczna, raport z 5 priorytetami w 5 dni roboczych; zaliczany na poczet abonamentu.
 - [Czym jest GEO](https://geolead.pl/blog/czym-jest-geo/): Wprowadzenie do Generative Engine Optimization i mechanizmu rekomendacji w modelach językowych.
@@ -56,13 +56,13 @@ Ta sama strona główna w językach rynków docelowych (DACH, Francja, rynki ang
 ## Narzędzia
 
 - [Generator promptów zakupowych AI](https://geolead.pl/narzedzia/pytania-zakupowe/): Bezpłatny generator 20 promptów zakupowych, czyli pytań zadawanych AI przez klientów (20 branż, 4 języki, 45 polskich miast) do samodzielnego sprawdzenia, czy ChatGPT, Gemini i Perplexity polecają firmę. Działa w przeglądarce, bez rejestracji.
-- [Skaner gotowości AI](https://geolead.pl/narzedzia/skaner-ai/): Bezpłatny skaner technicznej gotowości strony dla AI: dostęp botów AI w robots.txt (GPTBot, ClaudeBot, PerplexityBot i inne), dane strukturalne JSON-LD, treść widoczna bez JavaScriptu, meta, llms.txt, sitemap i Wikidata. Wynik 0–100. Mierzy gotowość techniczną, nie rekomendacje AI.
+- [Skaner gotowości AI](https://geolead.pl/narzedzia/skaner-ai/): Bezpłatny skaner technicznej gotowości strony dla AI: dostęp botów AI w robots.txt (GPTBot, ClaudeBot, PerplexityBot i inne), dane strukturalne JSON-LD, treść widoczna bez JavaScriptu, meta, llms.txt, sitemap i Wikidata. Wynik 0 do 100. Mierzy gotowość techniczną, nie rekomendacje AI.
 
 ## Słownik pojęć GEO
 
 - [Słownik GEO](https://geolead.pl/slownik/): Indeks pojęć Generative Engine Optimization w języku decydentów B2B.
-- [LLM — Large Language Model](https://geolead.pl/slownik/llm/): Duży model językowy (ChatGPT, Claude, Gemini); dwa źródła wiedzy: dane treningowe i wyszukiwanie w czasie odpowiedzi.
-- [RAG — Retrieval-Augmented Generation](https://geolead.pl/slownik/rag/): Co to jest RAG, jak działa w 4 krokach (wyszukiwanie, uzupełnienie, generowanie), model z RAG vs bez RAG i jak przygotować treści firmy.
+- [LLM: Large Language Model](https://geolead.pl/slownik/llm/): Duży model językowy (ChatGPT, Claude, Gemini); dwa źródła wiedzy: dane treningowe i wyszukiwanie w czasie odpowiedzi.
+- [RAG: Retrieval-Augmented Generation](https://geolead.pl/slownik/rag/): Co to jest RAG, jak działa w 4 krokach (wyszukiwanie, uzupełnienie, generowanie), model z RAG vs bez RAG i jak przygotować treści firmy.
 - [Entity Salience](https://geolead.pl/slownik/entity-salience/): Miara tego, jak centralne miejsce zajmuje encja (np. firma) w tekście; w GEO pojęcie pomocnicze przy redakcji treści, nie wskaźnik widoczności.
 - [Knowledge Graph](https://geolead.pl/slownik/knowledge-graph/): Baza faktów o encjach i relacjach (Google Knowledge Graph, Wikidata); skąd bierze dane o firmach i jak to sprawdzić.
 - [Halucynacje AI](https://geolead.pl/slownik/halucynacje-ai/): Pewnie brzmiące, nieprawdziwe odpowiedzi modeli o firmach (ceny, adresy, oferta, właściciele); typy, przyczyny i 6 sposobów ograniczenia ryzyka.
