@@ -52,7 +52,67 @@ function markdownResponse(text, canonical) {
   });
 }
 
-export async function onRequest({ request, next, env }) {
+// GL-262: licznik wizyt botów AI i zapytań o Markdown (D1, binding DB = baza geolead-scans z GL-238).
+// Bez IP. Zapis asynchroniczny (waitUntil) — nie spowalnia odpowiedzi. Brak bindingu DB = nic się nie zapisuje.
+// Typy: user = pobranie na żywo, bo człowiek właśnie pyta AI (najcenniejszy sygnał cytowania);
+// search = indeks wyszukiwarki AI; train = trening modeli; engine = klasyczna wyszukiwarka zasilająca AI.
+const AI_BOTS = [
+  ['ChatGPT-User', 'user'], ['OAI-SearchBot', 'search'], ['GPTBot', 'train'],
+  ['Claude-User', 'user'], ['Claude-SearchBot', 'search'], ['ClaudeBot', 'train'],
+  ['Perplexity-User', 'user'], ['PerplexityBot', 'search'],
+  ['MistralAI-User', 'user'], ['DuckAssistBot', 'search'], ['Applebot', 'search'],
+  ['Amazonbot', 'search'], ['meta-externalagent', 'train'], ['meta-externalfetcher', 'user'],
+  ['Bytespider', 'train'], ['CCBot', 'train'], ['cohere-ai', 'train'], ['YouBot', 'search'],
+  ['bingbot', 'engine'], ['Googlebot', 'engine'],
+];
+let tableReady = false;
+
+function classify(ua) {
+  const low = ua.toLowerCase();
+  for (const [name, kind] of AI_BOTS) if (low.includes(name.toLowerCase())) return { name, kind };
+  return null;
+}
+
+async function logHit(env, row) {
+  if (!tableReady) {
+    await env.DB.prepare(
+      `CREATE TABLE IF NOT EXISTS ai_hits (
+        id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT NOT NULL, path TEXT NOT NULL,
+        bot TEXT, kind TEXT, wants_md INTEGER NOT NULL, status INTEGER, ua TEXT)`,
+    ).run();
+    tableReady = true;
+  }
+  await env.DB.prepare(
+    'INSERT INTO ai_hits (ts, path, bot, kind, wants_md, status, ua) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)',
+  ).bind(row.ts, row.path, row.bot, row.kind, row.wantsMd, row.status, row.ua).run();
+}
+
+/** Loguje tylko strony treści (nie CSS/JS/obrazy), tylko boty AI lub zapytania o Markdown. */
+function track(ctx, request, url, status) {
+  const { env, waitUntil } = ctx;
+  if (!env.DB) return;
+  const p = url.pathname;
+  const isPage = p.endsWith('/') || p.endsWith('.md') || p === '/llms.txt' || p === '/robots.txt';
+  if (!isPage) return;
+  const ua = request.headers.get('User-Agent') || '';
+  const bot = classify(ua);
+  const wantsMd = wantsMarkdown(request) || p.endsWith('.md');
+  if (!bot && !wantsMd) return;
+  waitUntil(
+    logHit(env, {
+      ts: new Date().toISOString(), path: p, bot: bot?.name ?? null, kind: bot?.kind ?? 'other',
+      wantsMd: wantsMd ? 1 : 0, status, ua: ua.slice(0, 250),
+    }).catch(() => {}),
+  );
+}
+
+export async function onRequest(ctx) {
+  const res = await handle(ctx);
+  try { track(ctx, ctx.request, new URL(ctx.request.url), res.status); } catch (_) {}
+  return res;
+}
+
+async function handle({ request, next, env }) {
   const url = new URL(request.url);
   if (url.hostname.endsWith('.pages.dev')) {
     return Response.redirect(CANONICAL_ORIGIN + url.pathname + url.search, 301);
