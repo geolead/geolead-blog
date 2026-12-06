@@ -1124,9 +1124,33 @@ a.lb{text-decoration:none;display:inline-block}
           <label class="gate-label" for="cfCompany"><i class="fa-solid fa-building" aria-hidden="true"></i><span data-i18n="cf_company_lbl" set:html={t["cf_company_lbl"]}></span></label>
           <input class="form-input" type="text" id="cfCompany" data-i18n-ph="cf_company_ph" placeholder={t["cf_company_ph"]}>
         </div>
+        <!-- W13: kwalifikacja zapytania (temat i budżet) -->
+        <div class="grid md:grid-cols-2 gap-4" style="margin-bottom:1.1rem">
+          <div>
+            <label class="gate-label" for="cfTopic"><i class="fa-solid fa-list-check" aria-hidden="true"></i><span data-i18n="cf_topic_lbl" set:html={t["cf_topic_lbl"]}></span></label>
+            <select class="calc-select" id="cfTopic" required aria-required="true" aria-label={t.cf_topic_lbl}>
+              <option value="" disabled selected data-i18n="cf_topic_ph" set:html={t["cf_topic_ph"]}></option>
+              <option value="audit" data-i18n="cf_topic_audit" set:html={t["cf_topic_audit"]}></option>
+              <option value="subscription" data-i18n="cf_topic_sub" set:html={t["cf_topic_sub"]}></option>
+              <option value="consultation" data-i18n="cf_topic_consult" set:html={t["cf_topic_consult"]}></option>
+              <option value="other" data-i18n="cf_topic_other" set:html={t["cf_topic_other"]}></option>
+            </select>
+          </div>
+          <div>
+            <label class="gate-label" for="cfBudget"><i class="fa-solid fa-wallet" aria-hidden="true"></i><span data-i18n="cf_budget_lbl" set:html={t["cf_budget_lbl"]}></span></label>
+            <select class="calc-select" id="cfBudget" required aria-required="true" aria-label={t.cf_budget_lbl}>
+              <option value="" disabled selected data-i18n="cf_budget_ph" set:html={t["cf_budget_ph"]}></option>
+              <option value="lt1200" data-i18n="cf_budget_1" set:html={t["cf_budget_1"]}></option>
+              <option value="1200-2500" data-i18n="cf_budget_2" set:html={t["cf_budget_2"]}></option>
+              <option value="2500-6000" data-i18n="cf_budget_3" set:html={t["cf_budget_3"]}></option>
+              <option value="gt6000" data-i18n="cf_budget_4" set:html={t["cf_budget_4"]}></option>
+              <option value="unknown" data-i18n="cf_budget_0" set:html={t["cf_budget_0"]}></option>
+            </select>
+          </div>
+        </div>
         <div style="margin-bottom:1.4rem">
           <label class="gate-label" for="cfMsg"><i class="fa-solid fa-message" aria-hidden="true"></i><span data-i18n="cf_msg_lbl" set:html={t["cf_msg_lbl"]}></span></label>
-          <textarea class="form-textarea" id="cfMsg" rows="4" data-i18n-ph="cf_msg_ph" placeholder={t["cf_msg_ph"]}></textarea>
+          <textarea class="form-textarea" id="cfMsg" rows="4" required aria-required="true" minlength="20" data-i18n-ph="cf_msg_ph" placeholder={t["cf_msg_ph"]}></textarea>
         </div>
         <button class="btn-primary" onclick="submitContact()">
           <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
@@ -1362,17 +1386,21 @@ function submitContact(){
   const email=document.getElementById('cfEmail').value.trim();
   const company=document.getElementById('cfCompany').value.trim();
   const msg=document.getElementById('cfMsg').value.trim();
+  const topic=document.getElementById('cfTopic').value;
+  const budget=document.getElementById('cfBudget').value;
   const emailRx=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   const btn=document.querySelector('#contactFormWrap .btn-primary');
-  if(!name||!emailRx.test(email)||!company){
+  const oldReq=btn.parentNode.querySelector('.gl-form-req');if(oldReq)oldReq.remove();
+  if(!name||!emailRx.test(email)||!company||!topic||!budget||msg.length<20){
     btn.style.animation='shake .35s ease';
     setTimeout(()=>btn.style.animation='',400);
+    const rq=document.createElement('p');rq.className='gl-form-req';rq.setAttribute('role','alert');rq.style.cssText='font-size:0.78rem;color:#fc8181;margin-top:0.5rem;text-align:center';rq.textContent=T[lang].cf_req_err||'';btn.parentNode.insertBefore(rq,btn.nextSibling);
     return;
   }
   const cfBtn=document.querySelector('#contactFormWrap .btn-primary');
   const prevErr=cfBtn.parentNode.querySelector('.gl-form-err');if(prevErr)prevErr.remove();
   cfBtn.disabled=true;cfBtn.innerHTML='<div class="spin" style="width:14px;height:14px;border:2px solid rgba(7,7,18,0.25);border-top-color:#070712;border-radius:50%;animation:spin .8s linear infinite;margin-right:0.5rem"></div>'+(T[lang].sending||'Wysyłanie...');
-  const cfPayload={access_key:FORMS_API_KEY,subject:'GeoLead — Nowa wiadomość z formularza kontaktowego',from_name:name,email,company,message:msg||'(bez wiadomości)',lang,source:'contact_form',timestamp:new Date().toISOString()};
+  const cfPayload={access_key:FORMS_API_KEY,subject:'GeoLead — Zapytanie: '+topic+' | budżet: '+budget,from_name:name,email,company,topic,budget,message:msg,lang,source:'contact_form',timestamp:new Date().toISOString()};
   _w3fFetch(cfPayload,
     ()=>{document.getElementById('contactFormWrap').style.display='none';const s=document.getElementById('formSuccess');s.style.display='block';s.style.animation='none';void s.offsetWidth;s.style.animation='fadeUp .5s ease both';},
     (err)=>{cfBtn.disabled=false;cfBtn.innerHTML='<i class="fa-solid fa-calendar-check"></i> '+(T[lang].cf_btn||'Zarezerwuj');const ep=document.createElement('p');ep.className='gl-form-err';ep.style.cssText='font-size:0.78rem;color:#fc8181;margin-top:0.5rem';ep.innerHTML=(T[lang].err_msg||'Błąd komunikacji. Napisz na ')+'<a href="mailto:kontakt@geolead.pl" style="color:#ffb0b0;text-decoration:underline">kontakt@geolead.pl</a><br><span style="font-size:0.7rem;opacity:0.7">'+err.message+'</span>';cfBtn.parentNode.appendChild(ep);}

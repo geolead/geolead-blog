@@ -82,6 +82,19 @@ Audyt Start to wersja podstawowa. Dla firm, które już podjęły decyzję o pro
 | Dla kogo | sprawdzenie, czy problem istnieje | decyzja o projekcie GEO |
 | Zaliczenie na poczet abonamentu | tak, w ciągu 30 dni | tak, w ciągu 30 dni |
 
+### Audyt Start na tle rynku
+
+Ceny audytów widoczności w AI publikowane przez innych dostawców w Polsce. Odczyt ze stron dostawców 6.12.2026. Zakresy się różnią, dlatego podajemy też liczbę promptów i termin tam, gdzie dostawca je podaje.
+
+| Dostawca | Cena audytu | Zakres i termin według dostawcy | Źródło |
+|---|---|---|---|
+| **GeoLead, Audyt Start** | **990 zł netto** | 20 promptów zakupowych, 4 systemy AI, raport z 5 priorytetami, 5 dni roboczych | ta strona |
+| SimpleFast.ai | 1 490 zł netto | raport PDF, 5 dni roboczych | [simplefast.ai](https://www.simplefast.ai/uslugi/optymalizacja/audyt-widocznosci-w-ai) |
+| Aventium | 2 900 do 8 000 zł netto | cena zależna od liczby kategorii, 5 do 7 dni roboczych | [aventium.ai](https://aventium.ai/widocznosc) |
+| Harbingers | 3 000 do 4 400 zł (strona nie wskazuje netto ani brutto) | od 50 promptów, cena zależna od liczby promptów | [audyt-widocznosci.harbingers.io](https://audyt-widocznosci.harbingers.io/) |
+
+Ceny innych dostawców mogą się zmienić. Jeśli zauważysz nieaktualną wartość, napisz na kontakt@geolead.pl, poprawimy ją.
+
 ## Jak wygląda współpraca krok po kroku
 
 | Kiedy | Co się dzieje | Kto |
@@ -128,7 +141,7 @@ Jak taki pomiar wygląda w praktyce, pokazujemy na własnej marce: [pomiar widoc
 
 ### Ile kosztuje audyt widoczności w AI?
 
-Audyt Start kosztuje 990 zł netto. Obejmuje 20 promptów zakupowych sprawdzonych w ChatGPT, Gemini, Perplexity i Google AI Overviews, kontrolę techniczną strony, raport PDF z 5 priorytetami i 30 minut omówienia. Audyt pełny kosztuje równowartość jednej miesięcznej opłaty abonamentowej.
+Audyt Start kosztuje 990 zł netto. Obejmuje 20 promptów zakupowych sprawdzonych w ChatGPT, Gemini, Perplexity i Google AI Overviews, kontrolę techniczną strony, raport PDF z 5 priorytetami i 30 minut omówienia. Audyt pełny kosztuje równowartość jednej miesięcznej opłaty abonamentowej. Dla porównania: inni dostawcy w Polsce publikują ceny audytu od 1 490 zł netto do 8 000 zł netto (odczyt 6.12.2026, tabela wyżej).
 
 ### Ile trwa audyt widoczności w AI?
 
@@ -190,7 +203,7 @@ Tak, pierwszy krok zrobisz sam i za darmo. Generator promptów zakupowych tworzy
         {
           "@type": "Question",
           "name": "Ile kosztuje audyt widoczności w AI?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Audyt Start kosztuje 990 zł netto. Obejmuje 20 promptów zakupowych sprawdzonych w ChatGPT, Gemini, Perplexity i Google AI Overviews, kontrolę techniczną strony, raport PDF z 5 priorytetami i 30 minut omówienia. Audyt pełny kosztuje równowartość jednej miesięcznej opłaty abonamentowej." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Audyt Start kosztuje 990 zł netto. Obejmuje 20 promptów zakupowych sprawdzonych w ChatGPT, Gemini, Perplexity i Google AI Overviews, kontrolę techniczną strony, raport PDF z 5 priorytetami i 30 minut omówienia. Audyt pełny kosztuje równowartość jednej miesięcznej opłaty abonamentowej. Dla porównania: inni dostawcy w Polsce publikują ceny audytu od 1 490 zł netto do 8 000 zł netto (odczyt 6.12.2026)." }
         },
         {
           "@type": "Question",
