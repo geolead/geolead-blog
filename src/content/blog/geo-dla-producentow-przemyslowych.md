@@ -3,6 +3,7 @@ title: "GEO dla producentów przemysłowych B2B: jak sprawić, by AI wskazywało
 seoTitle: "GEO dla producentów przemysłowych B2B: dostawca w AI"
 description: "69% stron producentów z naszego badania nie mówi maszynom, kim jest firma. Jak producent B2B może być wskazywany przez ChatGPT i Gemini jako dostawca."
 pubDate: 2026-10-26
+updatedDate: 2026-12-08
 pillar: "branze"
 funnel: "bofu"
 keywords:
@@ -41,6 +42,10 @@ Przykład jest hipotetyczny, ale mechanizm jest realny. A w przemyśle problem z
 *Źródło: badanie GeoLead, pomiar 17.10.2026. Badanie mierzy gotowość techniczną, nie to, czy modele AI polecają firmy.*
 
 Dobra wiadomość: żaden producent nie blokował botów AI w pliku robots.txt. Drzwi są otwarte. Problem leży w tym, co bot znajduje po wejściu.
+
+### Grudzień 2026: czy AI poleca producentów?
+
+W grudniu sprawdziliśmy drugą stronę medalu: odpowiedzi AI. 30 producentów z czterech podbranż, 20 pytań zakupowych w ChatGPT, Perplexity i Google AI Overviews. ChatGPT rozpoznał z nazwy wszystkie 30 firm, ale **14 z 30 (47%) nie pojawiło się w żadnej odpowiedzi na pytania kupców**. Firmy widoczne i niewidoczne miały przy tym podobny wynik techniczny stron: średnio 69,1 i 67,5 pkt. Szczegóły i 10 najczęściej wymienianych firm: [Indeks widoczności w AI: producenci B2B 2026](/badania/indeks-widocznosci-ai-producenci-2026/). Swoją firmę sprawdzisz w [bezpłatnym mini-pomiarze na 3 pytaniach kupców](/narzedzia/czy-ai-poleca/).
 
 ## Dlaczego strony producentów są dla AI trudne
 
@@ -130,6 +135,7 @@ Stan techniczny strony sprawdzisz bezpłatnie [Skanerem gotowości AI](/narzedzi
 <div class="related">
 <h4>Czytaj dalej</h4>
 <ul>
+<li><a href="/badania/indeks-widocznosci-ai-producenci-2026/">Indeks widoczności w AI: producenci B2B 2026</a></li>
 <li><a href="/badania/gotowosc-ai-2026/">Badanie: gotowość polskich firm na wyszukiwanie w AI (2026)</a></li>
 <li><a href="/blog/jak-chatgpt-wybiera-firmy/">Jak ChatGPT decyduje, którą firmę polecić</a></li>
 <li><a href="/blog/geo-vs-seo/">GEO vs SEO: czym się różnią</a></li>
