@@ -58,6 +58,7 @@ Ta sama strona główna w językach rynków docelowych (DACH, Francja, rynki ang
 
 - [Generator promptów zakupowych AI](https://geolead.pl/narzedzia/pytania-zakupowe/): Bezpłatny generator 20 promptów zakupowych, czyli pytań zadawanych AI przez klientów (20 branż, 4 języki, 45 polskich miast) do samodzielnego sprawdzenia, czy ChatGPT, Gemini i Perplexity polecają firmę. Działa w przeglądarce, bez rejestracji.
 - [Skaner gotowości AI](https://geolead.pl/narzedzia/skaner-ai/): Bezpłatny skaner technicznej gotowości strony dla AI: dostęp botów AI w robots.txt (GPTBot, ClaudeBot, PerplexityBot i inne), dane strukturalne JSON-LD, treść widoczna bez JavaScriptu, meta, llms.txt, sitemap i Wikidata. Wynik 0 do 100. Mierzy gotowość techniczną, nie rekomendacje AI.
+- [Czy AI poleca Twoją firmę? Bezpłatny mini-pomiar](https://geolead.pl/narzedzia/czy-ai-poleca/): Formularz zgłoszenia: firma podaje 3 pytania kupców, GeoLead zadaje je w ChatGPT, Perplexity i Google AI Overviews (9 odpowiedzi) i w ciągu 2 dni roboczych odsyła wynik: czy firma jest wymieniana, kogo AI poleca zamiast niej i z jakich źródeł korzysta. Bezpłatnie.
 
 ## Słownik pojęć GEO
 

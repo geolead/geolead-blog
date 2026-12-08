@@ -28,8 +28,9 @@ export default defineConfig({
       // GL-212: polityka prywatności to też statyczny plik w public/.
       // GL-217: generator promptów, GL-224: skaner gotowości AI (statyczne pliki w public/narzedzia/).
       // GL-233: strona badania /badania/gotowosc-ai-2026/ (statyczny plik w public/badania/).
+      // GL-268: mini-pomiar /narzedzia/czy-ai-poleca/ (statyczny plik w public/narzedzia/).
       // GL-266: indeks /badania/indeks-widocznosci-ai-producenci-2026/ (statyczny plik w public/badania/).
-      customPages: ['https://geolead.pl/polityka-prywatnosci/', 'https://geolead.pl/narzedzia/pytania-zakupowe/', 'https://geolead.pl/narzedzia/skaner-ai/', 'https://geolead.pl/metodologia/', 'https://geolead.pl/badania/gotowosc-ai-2026/', 'https://geolead.pl/badania/indeks-widocznosci-ai-producenci-2026/'],
+      customPages: ['https://geolead.pl/polityka-prywatnosci/', 'https://geolead.pl/narzedzia/pytania-zakupowe/', 'https://geolead.pl/narzedzia/skaner-ai/', 'https://geolead.pl/metodologia/', 'https://geolead.pl/badania/gotowosc-ai-2026/', 'https://geolead.pl/badania/indeks-widocznosci-ai-producenci-2026/', 'https://geolead.pl/narzedzia/czy-ai-poleca/'],
       // Wykluczamy strony techniczne z sitemap, jeśli powstaną w przyszłości
       filter: (page) => !page.includes('/draft/'),
       i18n: {

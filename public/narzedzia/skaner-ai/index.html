@@ -150,6 +150,29 @@
       <div class="mt-5 rounded-xl border border-fuchsia-400/30 bg-fuchsia-400/[.05] p-4">
         <p class="text-slate-100 font-semibold" id="benchInsight"></p>
         <div class="flex flex-wrap gap-3 mt-4"><a id="benchCta" class="btn-main inline-flex items-center gap-2 no-underline" href="https://geolead.pl/audyt-widocznosci-w-ai/"><span id="benchCtaText"></span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a id="benchIndex" class="btn-soft inline-flex no-underline" href="https://geolead.pl/badania/indeks-widocznosci-ai-producenci-2026/" data-i18n="benchIndexLink">Zobacz indeks producentów</a></div>
+        <p class="text-sm mt-4"><a id="benchFree" href="https://geolead.pl/narzedzia/czy-ai-poleca/" data-i18n="benchFreeLink">Albo zacznij bezpłatnie: 3 pytania Twoich kupców, wynik w 2 dni robocze</a></p>
+      </div>
+    </section>
+
+    <!-- GL-268: raport z planem poprawek na e-mail (lead, Web3Forms) -->
+    <section id="leadReport" class="glass p-5 sm:p-7 mt-6" aria-labelledby="leadTitle">
+      <div class="grid md:grid-cols-[1fr_1.1fr] gap-6 items-start">
+        <div>
+          <p class="section-kicker" data-i18n="leadKicker">Raport dla zarządu</p>
+          <h3 id="leadTitle" class="heading text-xl sm:text-2xl font-bold mt-1" data-i18n="leadTitle">Wyślemy Ci raport z planem poprawek</h3>
+          <p class="mt-3 text-slate-300" data-i18n="leadText">Wynik skanu z komentarzem eksperta GeoLead: co poprawić najpierw, ile to pracy i czego skaner nie widzi. Gotowy do przekazania zarządowi lub agencji. Bezpłatnie.</p>
+        </div>
+        <form id="leadForm" novalidate>
+          <label class="label" for="leadEmail" data-i18n="leadEmailLabel">Służbowy e-mail</label>
+          <input id="leadEmail" type="email" class="field" autocomplete="email" required data-i18n-placeholder="leadEmailPh" placeholder="imie@firma.pl">
+          <label class="label mt-3" for="leadCompany" data-i18n="leadCompanyLabel">Firma (opcjonalnie)</label>
+          <input id="leadCompany" type="text" class="field" autocomplete="organization" maxlength="120">
+          <input type="checkbox" name="botcheck" id="leadBot" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="flex gap-3 items-start mt-4 text-sm text-slate-300"><input id="leadOffer" type="checkbox" class="checkbox mt-1"><span data-i18n="leadOffer">Możecie przesłać mi też informację o Audycie Start (opcjonalnie).</span></label>
+          <p class="text-xs text-slate-400 mt-3"><span data-i18n="leadPrivacy">Adres wykorzystamy do wysłania raportu i odpowiedzi na ewentualne pytania.</span> <a href="https://geolead.pl/polityka-prywatnosci/" data-i18n="privacy">Polityka prywatności</a></p>
+          <button id="leadSubmit" type="submit" class="btn-main mt-4 w-full sm:w-auto inline-flex items-center justify-center gap-2"><span data-i18n="leadSubmit">Wyślij mi raport</span><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          <p id="leadMsg" class="text-sm mt-3" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -910,6 +933,87 @@ function renderBenchmark() {
   }
 }
 
+// GL-268: formularz „raport z planem poprawek” (Web3Forms, ten sam klucz co formularz kontaktowy na stronie głównej).
+const LEAD_ENDPOINT = 'https://api.web3forms.com/submit';
+const LEAD_KEY = 'd3be610b-de09-436b-99c7-cf466f349c31';
+Object.assign(T.pl, {
+  leadKicker: 'Raport dla zarządu', leadTitle: 'Wyślemy Ci raport z planem poprawek',
+  leadText: 'Wynik skanu z komentarzem eksperta GeoLead: co poprawić najpierw, ile to pracy i czego skaner nie widzi. Gotowy do przekazania zarządowi lub agencji. Bezpłatnie.',
+  leadEmailLabel: 'Służbowy e-mail', leadEmailPh: 'imie@firma.pl', leadCompanyLabel: 'Firma (opcjonalnie)',
+  leadOffer: 'Możecie przesłać mi też informację o Audycie Start (opcjonalnie).',
+  leadPrivacy: 'Adres wykorzystamy do wysłania raportu i odpowiedzi na ewentualne pytania.',
+  leadSubmit: 'Wyślij mi raport', leadSending: 'Wysyłanie...',
+  leadOk: 'Dziękujemy. Raport z planem poprawek wyślemy na podany adres w ciągu 2 dni roboczych.',
+  leadBadEmail: 'Podaj poprawny adres e-mail.', leadErr: 'Nie udało się wysłać. Napisz na kontakt@geolead.pl.'
+});
+Object.assign(T.en, {
+  leadKicker: 'Report for management', leadTitle: 'Get the report with a fix plan',
+  leadText: 'Your scan result with comments from a GeoLead expert: what to fix first, how much work it is and what the scanner cannot see. Ready to forward to your board or agency. Free.',
+  leadEmailLabel: 'Business e-mail', leadEmailPh: 'name@company.com', leadCompanyLabel: 'Company (optional)',
+  leadOffer: 'You may also send me information about the Start Audit (optional).',
+  leadPrivacy: 'We will use this address to send the report and answer any questions.',
+  leadSubmit: 'Send me the report', leadSending: 'Sending...',
+  leadOk: 'Thank you. We will send the report with a fix plan within 2 business days.',
+  leadBadEmail: 'Please enter a valid e-mail address.', leadErr: 'Sending failed. Please write to kontakt@geolead.pl.'
+});
+Object.assign(T.de, {
+  leadKicker: 'Bericht für die Geschäftsführung', leadTitle: 'Wir senden dir den Bericht mit Maßnahmenplan',
+  leadText: 'Dein Scan-Ergebnis mit Kommentar eines GeoLead-Experten: was zuerst zu beheben ist, wie viel Aufwand es ist und was der Scanner nicht sieht. Bereit zur Weitergabe an Geschäftsführung oder Agentur. Kostenlos.',
+  leadEmailLabel: 'Geschäftliche E-Mail', leadEmailPh: 'name@firma.de', leadCompanyLabel: 'Unternehmen (optional)',
+  leadOffer: 'Ihr dürft mir auch Informationen zum Start-Audit senden (optional).',
+  leadPrivacy: 'Wir nutzen die Adresse, um den Bericht zu senden und Fragen zu beantworten.',
+  leadSubmit: 'Bericht anfordern', leadSending: 'Wird gesendet...',
+  leadOk: 'Danke. Wir senden den Bericht mit Maßnahmenplan innerhalb von 2 Werktagen.',
+  leadBadEmail: 'Bitte eine gültige E-Mail-Adresse eingeben.', leadErr: 'Senden fehlgeschlagen. Schreib an kontakt@geolead.pl.'
+});
+Object.assign(T.fr, {
+  leadKicker: 'Rapport pour la direction', leadTitle: 'Recevez le rapport avec un plan de corrections',
+  leadText: 'Le résultat du scan commenté par un expert GeoLead : quoi corriger d’abord, quel effort et ce que le scanner ne voit pas. Prêt à transmettre à la direction ou à votre agence. Gratuit.',
+  leadEmailLabel: 'E-mail professionnel', leadEmailPh: 'nom@entreprise.fr', leadCompanyLabel: 'Entreprise (facultatif)',
+  leadOffer: 'Vous pouvez aussi m’envoyer des informations sur l’Audit Start (facultatif).',
+  leadPrivacy: 'Nous utiliserons cette adresse pour envoyer le rapport et répondre à vos questions.',
+  leadSubmit: 'Recevoir le rapport', leadSending: 'Envoi...',
+  leadOk: 'Merci. Nous enverrons le rapport avec un plan de corrections sous 2 jours ouvrés.',
+  leadBadEmail: 'Saisissez une adresse e-mail valide.', leadErr: 'Échec de l’envoi. Écrivez à kontakt@geolead.pl.'
+});
+
+T.pl.benchFreeLink = 'Albo zacznij bezpłatnie: 3 pytania Twoich kupców, wynik w 2 dni robocze';
+T.en.benchFreeLink = "Or start for free: 3 of your buyers' questions, result in 2 business days (PL)";
+T.de.benchFreeLink = 'Oder kostenlos starten: 3 Fragen deiner Einkäufer, Ergebnis in 2 Werktagen (PL)';
+T.fr.benchFreeLink = 'Ou commencez gratuitement : 3 questions de vos acheteurs, résultat sous 2 jours ouvrés (PL)';
+
+const asciiSubj=(s)=>String(s).replace(/ł/g,'l').replace(/Ł/g,'L').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\x20-\x7E]/g,'');
+async function submitLead(event) {
+  event.preventDefault();
+  const tr = T[lang];
+  const msg = $('leadMsg');
+  const email = $('leadEmail').value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'text-sm mt-3 text-red-300'; msg.textContent = tr.leadBadEmail; $('leadEmail').focus(); return; }
+  if ($('leadBot').checked || !report) return;
+  const btn = $('leadSubmit');
+  btn.disabled = true; msg.className = 'text-sm mt-3 text-slate-300'; msg.textContent = tr.leadSending;
+  const site = report.finalUrl || report.url || '';
+  const payload = {
+    access_key: LEAD_KEY,
+    subject: asciiSubj('GeoLead | Skaner: raport | ' + Math.round(Number(report.score) || 0) + '/100 | ' + site.replace(/^https?:\/\//, '').slice(0, 60)),
+    from_name: $('leadCompany').value.trim() || email,
+    email, company: $('leadCompany').value.trim(), site, score: report.score, grade: report.grade,
+    offer_consent: $('leadOffer').checked ? 'TAK' : 'NIE', lang, source: 'scanner_report', timestamp: new Date().toISOString(),
+    message: reportText()
+  };
+  try {
+    const response = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok || data.success === false) throw new Error(data.message || 'HTTP ' + response.status);
+    $('leadForm').querySelectorAll('input,button').forEach((node) => { node.disabled = true; });
+    msg.className = 'text-sm mt-3 text-emerald-300 font-semibold'; msg.textContent = tr.leadOk;
+    track('generate_lead', { form_type: 'scanner_report', score: report.score, offer_consent: payload.offer_consent });
+  } catch (error) {
+    btn.disabled = false; msg.className = 'text-sm mt-3 text-red-300'; msg.textContent = tr.leadErr;
+    track('lead_error', { form_type: 'scanner_report' });
+  }
+}
+
 function renderReport() {
   if (!report) return;
   const score = Number(report.score) || 0;
@@ -1047,6 +1151,8 @@ document.querySelectorAll('[data-lang]').forEach((button) => button.addEventList
 $('auditCta').addEventListener('click', () => track('cta_click', { target: 'audyt_start' }));
 $('benchCta').addEventListener('click', () => track('cta_click', { target: 'audyt_start_benchmark', band: $('benchCta').dataset.band || '' }));
 $('benchIndex').addEventListener('click', () => track('cta_click', { target: 'indeks_benchmark' }));
+$('leadForm').addEventListener('submit', submitLead);
+$('benchFree').addEventListener('click', () => track('cta_click', { target: 'czy_ai_poleca_benchmark' }));
 $('consultCta').addEventListener('click', () => track('cta_click', { target: 'konsultacja' }));
 $('generatorLink').addEventListener('click', () => track('cta_click', { target: 'generator_promptow' }));
 translate();
