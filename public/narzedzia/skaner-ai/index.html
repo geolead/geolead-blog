@@ -81,6 +81,7 @@
 .bot-table thead{background:#111129;color:#f1f5f9}
 .bot-table tbody tr:last-child th,.bot-table tbody tr:last-child td{border-bottom:0}
 .bot-table tbody tr:nth-child(even){background:rgba(255,255,255,.03)}
+.bench-row{display:grid;grid-template-columns:minmax(0,13rem) 1fr 3.2rem;gap:.8rem;align-items:center}.bench-track{height:12px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}.bench-fill{height:100%;border-radius:999px;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}.bench-you .bench-fill{background:linear-gradient(90deg,var(--f),var(--c))}.bench-ref .bench-fill{background:rgba(148,163,184,.55)}.bench-label{font-size:.88rem;color:#cbd5e1}.bench-you .bench-label{color:#fff;font-weight:800}.bench-val{text-align:right;font-weight:800;color:#e2e8f0;font-variant-numeric:tabular-nums}@media(max-width:520px){.bench-row{grid-template-columns:1fr 3rem}.bench-label{grid-column:1/-1}}
 @media(max-width:390px){.check-card{padding:13px}.detail-row{grid-template-columns:1fr}.grade-badge{font-size:1.7rem}.bot-table th,.bot-table td{padding:10px 7px}}
 [tabindex="-1"]:focus{outline:none}
 </style>
@@ -138,6 +139,19 @@
         <p class="text-sm break-all"><span data-i18n="scannedUrl">Sprawdzona strona:</span> <span id="scanFinalUrl" class="text-slate-200"></span></p>
       </div>
     </div>
+
+    <!-- GL-267: benchmark na tle badań GeoLead (dane: /badania/gotowosc-ai-2026/, /badania/indeks-widocznosci-ai-producenci-2026/) -->
+    <section id="benchmark" class="glass p-5 sm:p-7 mt-6 fade-up" aria-labelledby="benchTitle">
+      <p class="section-kicker" data-i18n="benchKicker">Na tle rynku</p>
+      <h3 id="benchTitle" class="heading text-xl sm:text-2xl font-bold mt-1 mb-5" data-i18n="benchTitle">Twój wynik na tle przebadanych firm</h3>
+      <div class="grid gap-3" id="benchBars"></div>
+      <p class="note text-xs mt-3 text-slate-400" data-i18n="benchSource">Średnie z badań GeoLead tym samym skanerem: 117 stron polskich firm (17.10.2026) i 27 stron producentów B2B (7.12.2026).</p>
+      <p id="benchJsonld" class="mt-5 text-slate-200"></p>
+      <div class="mt-5 rounded-xl border border-fuchsia-400/30 bg-fuchsia-400/[.05] p-4">
+        <p class="text-slate-100 font-semibold" id="benchInsight"></p>
+        <div class="flex flex-wrap gap-3 mt-4"><a id="benchCta" class="btn-main inline-flex items-center gap-2 no-underline" href="https://geolead.pl/audyt-widocznosci-w-ai/"><span id="benchCtaText"></span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a id="benchIndex" class="btn-soft inline-flex no-underline" href="https://geolead.pl/badania/indeks-widocznosci-ai-producenci-2026/" data-i18n="benchIndexLink">Zobacz indeks producentów</a></div>
+      </div>
+    </section>
 
     <h3 class="heading text-xl sm:text-2xl font-bold mt-10 mb-4" data-i18n="checksTitle">8 obszarów gotowości</h3>
     <div id="checksGrid" class="grid md:grid-cols-2 gap-3"></div>
@@ -810,6 +824,92 @@ function renderBots() {
   }
 }
 
+// GL-267: benchmark wyniku skanera na tle badań GeoLead (wartości z opublikowanych raportów).
+const BENCH = { all: 76.2, producers: 68.3, noEntityProducersPct: 59, noEntityAllPct: 36, invisible: 14, sample: 30 };
+Object.assign(T.pl, {
+  benchKicker: 'Na tle rynku', benchTitle: 'Twój wynik na tle przebadanych firm',
+  benchSource: 'Średnie z badań GeoLead tym samym skanerem: 117 stron polskich firm (17.10.2026) i 27 stron producentów B2B (7.12.2026).',
+  benchYou: 'Twoja strona', benchAll: 'Średnia 117 polskich firm', benchProducers: 'Średnia producentów B2B',
+  benchNoEntity: 'Twoja strona nie opisuje firmy w danych strukturalnych (JSON-LD). Ten sam brak ma 59% stron producentów B2B z naszego indeksu i 36% stron ze 117 przebadanych firm.',
+  benchHasEntity: 'Twoja strona opisuje firmę w danych strukturalnych (JSON-LD). Wśród producentów B2B z naszego indeksu takiego opisu nie ma 59% stron.',
+  benchInsightLow: 'Wynik poniżej średniej to pierwszy sygnał. Drugi jest ważniejszy: w naszym indeksie 14 z 30 producentów nie pojawiło się w żadnej odpowiedzi AI na pytania kupców. Sprawdź, kogo AI poleca zamiast Ciebie.',
+  benchInsightHigh: 'Technicznie jesteś powyżej średniej. To jednak nie wystarcza: w naszym indeksie 14 z 30 producentów nie pojawiło się w żadnej odpowiedzi AI na pytania kupców, a firmy widoczne i niewidoczne miały podobny wynik techniczny. Sprawdź, czy AI poleca Twoją firmę.',
+  benchCtaLow: 'Sprawdź, kogo AI poleca zamiast Ciebie', benchCtaHigh: 'Sprawdź, czy AI poleca Twoją firmę',
+  benchIndexLink: 'Zobacz indeks producentów'
+});
+Object.assign(T.en, {
+  benchKicker: 'Market context', benchTitle: 'Your score compared with the companies we studied',
+  benchSource: 'Averages from GeoLead studies using the same scanner: 117 Polish company websites (17 Oct 2026) and 27 B2B manufacturer websites (7 Dec 2026).',
+  benchYou: 'Your website', benchAll: 'Average of 117 Polish companies', benchProducers: 'Average of B2B manufacturers',
+  benchNoEntity: 'Your website does not describe the company in structured data (JSON-LD). 59% of B2B manufacturer websites in our index and 36% of the 117 studied companies share this gap.',
+  benchHasEntity: 'Your website describes the company in structured data (JSON-LD). 59% of B2B manufacturer websites in our index do not.',
+  benchInsightLow: 'A below-average score is the first signal. The second matters more: in our index, 14 of 30 manufacturers did not appear in any AI answer to buyer questions. See who AI recommends instead of you.',
+  benchInsightHigh: 'Technically you are above average. That is not enough: in our index, 14 of 30 manufacturers did not appear in any AI answer to buyer questions, and visible and invisible companies had similar technical scores. Check whether AI recommends your company.',
+  benchCtaLow: 'See who AI recommends instead of you', benchCtaHigh: 'Check whether AI recommends you',
+  benchIndexLink: 'View the manufacturer index (PL)'
+});
+Object.assign(T.de, {
+  benchKicker: 'Marktvergleich', benchTitle: 'Dein Ergebnis im Vergleich zu den untersuchten Unternehmen',
+  benchSource: 'Durchschnittswerte aus GeoLead-Studien mit demselben Scanner: 117 Websites polnischer Unternehmen (17.10.2026) und 27 Websites von B2B-Herstellern (7.12.2026).',
+  benchYou: 'Deine Website', benchAll: 'Durchschnitt 117 polnischer Unternehmen', benchProducers: 'Durchschnitt B2B-Hersteller',
+  benchNoEntity: 'Deine Website beschreibt das Unternehmen nicht in strukturierten Daten (JSON-LD). Diese Lücke haben 59% der B2B-Hersteller in unserem Index und 36% der 117 untersuchten Unternehmen.',
+  benchHasEntity: 'Deine Website beschreibt das Unternehmen in strukturierten Daten (JSON-LD). 59% der B2B-Hersteller in unserem Index tun das nicht.',
+  benchInsightLow: 'Ein unterdurchschnittliches Ergebnis ist das erste Signal. Das zweite wiegt schwerer: In unserem Index erschienen 14 von 30 Herstellern in keiner KI-Antwort auf Einkäuferfragen. Prüfe, wen die KI statt dir empfiehlt.',
+  benchInsightHigh: 'Technisch liegst du über dem Durchschnitt. Das reicht nicht: In unserem Index erschienen 14 von 30 Herstellern in keiner KI-Antwort auf Einkäuferfragen, und sichtbare wie unsichtbare Unternehmen hatten ähnliche technische Werte. Prüfe, ob die KI dein Unternehmen empfiehlt.',
+  benchCtaLow: 'Wen empfiehlt die KI statt dir?', benchCtaHigh: 'Empfiehlt die KI dein Unternehmen?',
+  benchIndexLink: 'Herstellerindex ansehen (PL)'
+});
+Object.assign(T.fr, {
+  benchKicker: 'Comparaison', benchTitle: 'Votre score face aux entreprises étudiées',
+  benchSource: 'Moyennes des études GeoLead réalisées avec le même scanner : 117 sites d’entreprises polonaises (17.10.2026) et 27 sites de fabricants B2B (7.12.2026).',
+  benchYou: 'Votre site', benchAll: 'Moyenne de 117 entreprises polonaises', benchProducers: 'Moyenne des fabricants B2B',
+  benchNoEntity: 'Votre site ne décrit pas l’entreprise dans les données structurées (JSON-LD). 59% des sites de fabricants B2B de notre index et 36% des 117 entreprises étudiées présentent la même lacune.',
+  benchHasEntity: 'Votre site décrit l’entreprise dans les données structurées (JSON-LD). 59% des sites de fabricants B2B de notre index ne le font pas.',
+  benchInsightLow: 'Un score inférieur à la moyenne est un premier signal. Le second compte davantage : dans notre index, 14 fabricants sur 30 n’apparaissent dans aucune réponse IA aux questions d’acheteurs. Découvrez qui l’IA recommande à votre place.',
+  benchInsightHigh: 'Techniquement, vous êtes au-dessus de la moyenne. Cela ne suffit pas : dans notre index, 14 fabricants sur 30 n’apparaissent dans aucune réponse IA aux questions d’acheteurs, et les entreprises visibles comme invisibles avaient des scores techniques proches. Vérifiez si l’IA recommande votre entreprise.',
+  benchCtaLow: 'Qui l’IA recommande-t-elle à votre place ?', benchCtaHigh: 'L’IA recommande-t-elle votre entreprise ?',
+  benchIndexLink: 'Voir l’index des fabricants (PL)'
+});
+
+let benchTracked = false;
+function renderBenchmark() {
+  if (!report) return;
+  const tr = T[lang];
+  const score = Math.max(0, Math.min(100, Number(report.score) || 0));
+  const rows = [
+    ['bench-you', tr.benchYou, score],
+    ['bench-ref', tr.benchAll, BENCH.all],
+    ['bench-ref', tr.benchProducers, BENCH.producers]
+  ];
+  const root = $('benchBars');
+  root.replaceChildren();
+  const fills = [];
+  for (const [cls, label, value] of rows) {
+    const row = el('div', 'bench-row ' + cls);
+    row.append(el('span', 'bench-label', label));
+    const bar = el('div', 'bench-track');
+    bar.setAttribute('role', 'img');
+    bar.setAttribute('aria-label', `${label}: ${formatNumber(value)} / 100`);
+    const fill = el('div', 'bench-fill');
+    bar.append(fill);
+    row.append(bar, el('span', 'bench-val', formatNumber(value)));
+    root.append(row);
+    fills.push([fill, value]);
+  }
+  requestAnimationFrame(() => requestAnimationFrame(() => fills.forEach(([fill, value]) => { fill.style.width = value + '%'; })));
+  const jsonld = report.checks?.find((item) => item.id === 'jsonld');
+  const hasEntity = jsonld && Number(jsonld.points) > 5;
+  $('benchJsonld').textContent = hasEntity ? tr.benchHasEntity : tr.benchNoEntity;
+  const low = score < BENCH.all;
+  $('benchInsight').textContent = low ? tr.benchInsightLow : tr.benchInsightHigh;
+  $('benchCtaText').textContent = low ? tr.benchCtaLow : tr.benchCtaHigh;
+  $('benchCta').dataset.band = low ? 'below_avg' : 'above_avg';
+  if (!benchTracked) {
+    benchTracked = true;
+    track('benchmark_view', { band: low ? 'below_avg' : 'above_avg', has_entity: hasEntity ? 1 : 0 });
+  }
+}
+
 function renderReport() {
   if (!report) return;
   const score = Number(report.score) || 0;
@@ -833,6 +933,7 @@ function renderReport() {
   renderChecks();
   renderFixes();
   renderBots();
+  renderBenchmark();
 }
 
 function reportText() {
@@ -944,6 +1045,8 @@ $('copyReport').addEventListener('click', copyReport);
 $('downloadJson').addEventListener('click', downloadJson);
 document.querySelectorAll('[data-lang]').forEach((button) => button.addEventListener('click', () => changeLanguage(button.dataset.lang)));
 $('auditCta').addEventListener('click', () => track('cta_click', { target: 'audyt_start' }));
+$('benchCta').addEventListener('click', () => track('cta_click', { target: 'audyt_start_benchmark', band: $('benchCta').dataset.band || '' }));
+$('benchIndex').addEventListener('click', () => track('cta_click', { target: 'indeks_benchmark' }));
 $('consultCta').addEventListener('click', () => track('cta_click', { target: 'konsultacja' }));
 $('generatorLink').addEventListener('click', () => track('cta_click', { target: 'generator_promptow' }));
 translate();
