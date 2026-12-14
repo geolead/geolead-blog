@@ -34,6 +34,7 @@ Firmy, które jeszcze dwa lata temu walczyły wyłącznie o pozycję w Google, d
 <p><strong>Najpierw sprawdź, kogo AI poleca w Twojej branży</strong></p>
 <p>Audyt Start: 20 pytań zakupowych w ChatGPT, Gemini, Perplexity i Google AI Overviews, lista konkurentów i cytowanych źródeł. Raport w 5 dni roboczych, 990 zł netto.</p>
 <a href="/audyt-widocznosci-w-ai/" class="btn-nav" style="font-size:0.9rem;padding:0.7rem 1.6rem">Zobacz zakres audytu</a>
+<p style="margin:1rem 0 0;font-size:0.9rem">Wolisz zacząć bez kosztów? <a href="/narzedzia/czy-ai-poleca/">Bezpłatny mini-pomiar</a>: 3 pytania Twoich kupców, wynik w 2 dni robocze.</p>
 </div>
 
 ## Czym jest agencja GEO?
@@ -92,6 +93,13 @@ GEO działa najlepiej tam, gdzie klient przed zakupem pyta o rekomendację, zami
 - **Nieruchomości komercyjne i deweloperzy**: inwestorzy używają Perplexity do shortlistowania partnerów
 
 Jeśli Twój klient podejmuje przemyślaną decyzję zakupową i ma nawyk pytania (w Google albo znajomych), zapyta też AI.
+
+<div class="article-cta glass" style="margin:2rem 0 2.5rem">
+<p><strong>Czy AI poleca Twoją firmę, czy konkurencję?</strong></p>
+<p>Podaj 3 pytania, które zadają Twoi kupcy. Zadamy je w ChatGPT, Perplexity i Google AI Overviews i w 2 dni robocze odeślemy wynik: czy Twoja firma pojawia się w odpowiedziach i kogo AI poleca zamiast niej. Bez opłat.</p>
+<a href="/narzedzia/czy-ai-poleca/" class="btn-nav" style="font-size:0.9rem;padding:0.7rem 1.6rem">Bezpłatny mini-pomiar</a>
+<p style="margin:1rem 0 0;font-size:0.9rem">Masz pytanie? <a href="/#contact">Bezpłatna konsultacja</a>: odpowiedź w 24 godziny robocze.</p>
+</div>
 
 ## Jak wybrać agencję GEO: 7 pytań przed podpisaniem umowy
 

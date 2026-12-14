@@ -14,7 +14,7 @@ keywords:
 
 **Query fan-out (rozgałęzianie zapytań) to technika, w której system AI rozbija jedno pytanie użytkownika na kilka lub kilkanaście osobnych wyszukiwań, wykonuje je równolegle, a potem łączy znalezione fragmenty w jedną odpowiedź.** Google opisał ją publicznie przy prezentacji AI Mode w 2025 r. Podobnie działają ChatGPT z wyszukiwaniem, Perplexity i Copilot, choć szczegóły nie są w pełni jawne.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 ## Przykład
 

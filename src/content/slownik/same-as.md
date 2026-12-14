@@ -15,7 +15,7 @@ keywords:
 
 **sameAs to właściwość słownika Schema.org, w której strona podaje adresy innych miejsc w sieci opisujących ten sam podmiot: tę samą firmę, osobę albo produkt.** W praktyce to lista linków do oficjalnych profili firmy, zapisana w danych strukturalnych [JSON-LD](/slownik/json-ld/). Użytkownik jej nie widzi. Wyszukiwarka odczytuje z niej, że strona, profil na LinkedIn i wpis w katalogu dotyczą jednej [encji](/slownik/encja/).
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 Google w dokumentacji danych strukturalnych dla organizacji opisuje sameAs jako adres strony w innym serwisie z dodatkowymi informacjami o organizacji i umieszcza je na liście właściwości zalecanych.
 

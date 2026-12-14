@@ -15,7 +15,7 @@ keywords:
 
 **Halucynacja AI to odpowiedź modelu językowego, która brzmi pewnie i spójnie, ale zawiera nieprawdziwe informacje.** Model nie „kłamie” świadomie. Generuje tekst, który statystycznie pasuje do pytania, a gdy brakuje mu pewnych danych, wypełnia lukę czymś, co brzmi wiarygodnie.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 Dla firmy to problem praktyczny. Klient pyta asystenta AI o cenę, godziny, zakres usług albo o to, kto jest właścicielem marki, i dostaje odpowiedź, której nie ma jak od razu sprawdzić. Jeśli odpowiedź jest błędna, decyzja zapada na podstawie błędu.
 

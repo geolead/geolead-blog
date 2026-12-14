@@ -14,7 +14,7 @@ keywords:
 
 **Share of Voice w AI to udział marki we wzmiankach lub rekomendacjach w odpowiedziach asystentów AI (ChatGPT, Gemini, Perplexity, Google AI Overviews, Copilot) na stały zestaw pytań z jej rynku.** To odpowiednik udziału w wynikach wyszukiwania albo w rozmowach w mediach, tyle że liczony w odpowiedziach generowanych przez AI.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 ## Jak się go liczy
 

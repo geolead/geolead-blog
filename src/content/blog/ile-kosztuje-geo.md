@@ -107,7 +107,7 @@ Inni dostawcy w Polsce publikują ceny audytu widoczności w AI od 1 490 zł net
 
 Wynikiem audytu jest raport, który zostaje u Ciebie niezależnie od dalszej współpracy: jak modele AI opisują dziś Twoją firmę, kogo polecają zamiast Ciebie, z jakich źródeł korzystają i co konkretnie blokuje Twoją widoczność.
 
-Przed audytem możesz skorzystać z bezpłatnej konsultacji. Odpowiadamy w ciągu 24 godzin roboczych.
+Przed audytem możesz skorzystać z bezpłatnej konsultacji. Odpowiadamy w ciągu 24 godzin roboczych. Jeśli najpierw chcesz zobaczyć skalę problemu, zamów [bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców w ChatGPT, Perplexity i Google AI Overviews, wynik w 2 dni robocze.
 
 ## Narzędzia do pomiaru: w cenie abonamentu
 
@@ -208,6 +208,7 @@ Najniższy abonament to 1 200 zł netto miesięcznie, a sprawdzenie stanu wyjśc
 <h4>Czytaj dalej</h4>
 <ul>
 <li><a href="/audyt-widocznosci-w-ai/">Audyt widoczności w AI: 990 zł netto</a></li>
+<li><a href="/narzedzia/czy-ai-poleca/">Czy AI poleca Twoją firmę? Bezpłatny mini-pomiar</a></li>
 <li><a href="/blog/pozycjonowanie-w-chatgpt/">Pozycjonowanie w ChatGPT: za co płacisz i jak to sprawdzić</a></li>
 <li><a href="/blog/agencja-geo-polska/">Jak wybrać agencję GEO: 7 pytań przed umową</a></li>
 <li><a href="/blog/geo-dla-msp/">GEO dla MŚP: kiedy się opłaca i od czego zacząć</a></li>

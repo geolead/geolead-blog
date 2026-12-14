@@ -14,7 +14,7 @@ keywords:
 
 **llms.txt to plik tekstowy w formacie Markdown, umieszczony w głównym katalogu strony (np. `przyklad.pl/llms.txt`), który w kilku akapitach opisuje serwis i wskazuje najważniejsze podstrony.** Ma ułatwić modelom językowym i agentom AI szybkie zrozumienie, czym zajmuje się firma, bez przechodzenia przez menu, skrypty i banery.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 Format zaproponował Jeremy Howard (Answer.AI) we wrześniu 2024 r. Specyfikacja jest publiczna na llmstxt.org.
 

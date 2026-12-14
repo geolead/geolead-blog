@@ -15,7 +15,7 @@ keywords:
 
 **E-E-A-T to skrót od Experience, Expertise, Authoritativeness, Trustworthiness, czyli doświadczenie, ekspertyza, autorytet i wiarygodność.** Google używa go do opisania cech treści, które jego systemy mają rozpoznawać jako pomocne i godne zaufania. To nie jest pojedynczy wskaźnik ani punktacja, którą da się odczytać w narzędziu.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 Do grudnia 2022 r. skrót miał trzy litery: E-A-T. Wtedy Google dopisał w wytycznych dla osób oceniających jakość wyszukiwania pierwsze E, czyli doświadczenie: to, czy autor zna temat z własnej praktyki.
 

@@ -15,7 +15,7 @@ keywords:
 
 **Encja (ang. entity) to pojedynczy, jednoznacznie rozpoznawalny obiekt: firma, osoba, miejsce, produkt, wydarzenie albo pojęcie.** Encja to nie słowo, tylko „rzecz”, do której słowa się odnoszą. „Apple” w zdaniu o iPhonie i „apple” w przepisie na szarlotkę to ten sam ciąg liter, ale dwie różne encje.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 Po angielsku: *entity*. W krzyżówkach encję opisuje się czasem jako „pojedynczy, unikalny obiekt w grafie wiedzy”.
 

@@ -471,6 +471,9 @@ a.lb{text-decoration:none;display:inline-block}
       <a href="#calc" class="btn-hp"><i class="fa-solid fa-calculator" aria-hidden="true"></i><span data-i18n="hero_btn1" set:html={t["hero_btn1"]}></span></a>
       <a href="#social-proof" class="btn-ho"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span data-i18n="hero_btn2" set:html={t["hero_btn2"]}></span></a>
     </div>
+    {lang === 'pl' && (
+      <p class="a4" style="margin:1.2rem auto 0;font-size:.92rem;color:var(--text-lo)">Wolisz zacząć bez kosztów? <a href="/narzedzia/czy-ai-poleca/" style="color:var(--c);font-weight:600" onclick="try{gtag('event','cta_click',{target:'hero_mini_pomiar'})}catch(e){}">Sprawdzimy bezpłatnie, czy AI poleca Twoją firmę</a>: 3 pytania Twoich kupców, wynik w 2 dni robocze.</p>
+    )}
     <!-- AI Console -->
     <div class="mt-12 a7" style="perspective:1200px">
       <div class="ai-con">

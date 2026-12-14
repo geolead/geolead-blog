@@ -15,7 +15,7 @@ keywords:
 
 **AI Overviews (po polsku „Przeglądy od AI”) to odpowiedzi generowane przez model Gemini i wyświetlane nad zwykłymi wynikami wyszukiwania Google, z linkami do stron, na których się opierają.** W Polsce Google pokazuje je od marca 2025 r. Pojawiają się głównie przy pytaniach informacyjnych i porównawczych, rzadziej przy prostych zapytaniach o markę.
 
-> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact).
+> **Chcesz wiedzieć, co ChatGPT i Gemini mówią o Twojej firmie?** Sprawdzamy to w [Audycie Start za 990 zł netto](/audyt-widocznosci-w-ai/): 20 pytań zakupowych, 4 systemy AI, raport w 5 dni roboczych. Masz pytanie? [Bezpłatna konsultacja](/#contact). Wolisz zacząć bez kosztów? [Bezpłatny mini-pomiar](/narzedzia/czy-ai-poleca/): 3 pytania Twoich kupców, 3 systemy AI, wynik w 2 dni robocze.
 
 ## AI Overviews a AI Mode
 
