@@ -1356,8 +1356,8 @@ function showResults(ind,reach,t){
   document.getElementById('resTime').textContent=m.mLo+'\u2013'+m.mHi+(t.months_suffix||' mies.');
   const r=t.curr_lo||1, lo=Math.round(m.pLo*r/100)*100, hi=Math.round(m.pHi*r/100)*100, sym=t.curr_sym||'z\u0142';
   document.getElementById('resPrice').textContent=lang==='pl'
-    ?'od '+lo.toLocaleString('pl-PL')+' do '+hi.toLocaleString('pl-PL')+' z\u0142/mies.'
-    :sym+lo.toLocaleString()+'\u2013'+sym+hi.toLocaleString()+(t.price_suffix||'/mies.');
+    ?'od '+lo.toLocaleString('pl-PL')+' do '+hi.toLocaleString('pl-PL')+' z\u0142\u002Fmies.'
+    :sym+lo.toLocaleString()+'\u2013'+sym+hi.toLocaleString()+(t.price_suffix||'\u002Fmies.');
   const res=document.getElementById('calcResults');
   res.style.display='block'; res.style.animation='none'; void res.offsetWidth; res.style.animation='fadeUp .5s ease both';
 }
